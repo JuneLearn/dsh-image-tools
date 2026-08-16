@@ -100,13 +100,18 @@ Services are ordered from highest to lowest priority.
 
 ### 2. Generate images
 
-Ask the agent to call `image-generate`, for example:
+Once configured, there is no need to mention a tool, model, or parameter. Just describe what you
+want in the conversation:
 
-```text
-Call image-generate with the default service and create two 16:9 high-quality future-city concept images.
-```
+> Create a cute moe-style image of a blue whale maid.
 
-Common parameters:
+DSH automatically calls `image-generate` and tries the configured services in order. You can also
+describe the quantity, composition, and quality naturally:
+
+> Create two high-quality 16:9 cinematic concept images of a futuristic city.
+
+<details>
+<summary>View available tool parameters</summary>
 
 - `prompt`: required image prompt;
 - `profile`: optional service ID; omitting it enables ordered failover;
@@ -121,21 +126,26 @@ Prefer `aspect_ratio` alone for composition ratios. If a model sends redundant s
 arguments such as `portrait` plus `3:4`, the explicit ratio wins; a real orientation conflict is
 still rejected.
 
+</details>
+
 ### 3. Edit images
 
-`image-edit` accepts a local image under the current session working directory or an earlier
-`asset:image-*` result:
+After generating an image, continue naturally in the same conversation:
 
-```text
-Call image-edit with the previous asset:image-* result and turn the sky into a sunset while preserving the buildings.
-```
+> Change the background of the previous image to an underwater castle, but keep the character unchanged.
 
-Editing adds these parameters:
+DSH automatically references the previous result and calls `image-edit`. You can also upload a local
+image from the current session working directory as a reference.
+
+<details>
+<summary>View image editing parameters</summary>
 
 - `refs`: required array of local paths or `asset:image-*` values;
 - `mask`: optional alpha PNG matching the first reference dimensions when the model supports masks.
 
 Remote reference URLs and paths outside the current session working directory are rejected.
+
+</details>
 
 ### 4. Manage service order
 
