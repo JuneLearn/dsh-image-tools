@@ -1,0 +1,4 @@
+# Mount the host and Web client halves of DSH Image Tools.
+- insert:
+    - id: image-tools
+      name: dsh-image-tools
