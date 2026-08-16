@@ -4,6 +4,10 @@
 `image-generate` 和 `image-edit` 工具连接 OpenAI Images 兼容服务与 Google Gemini
 Interactions API。
 
+![DSH Image Tools 生成的蓝色鲸鱼女仆示例](./docs/images/demo.jpg)
+
+由插件调用 `image-generate` 生成，展示 16:9 图片输出效果。
+
 [English](./README.md)
 
 ## 第三方服务推荐（含邀请链接）
@@ -78,12 +82,6 @@ pnpm dsh web
 包内的 `dsh.bundle` 声明会自动挂载 Host 和 Web 客户端，不需要手工编辑 profile patch。
 
 ## 使用
-
-### 效果演示
-
-![DSH Image Tools 生成的蓝色鲸鱼女仆示例](./docs/images/demo.jpg)
-
-上图由插件调用 `image-generate` 生成，用于展示 16:9 图片输出效果。
 
 ### 1. 配置图片服务
 

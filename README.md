@@ -4,6 +4,10 @@ Unified multi-provider image generation and editing for DeepSeek Harness through
 `image-generate` and `image-edit` tools backed by OpenAI Images-compatible services and the Google
 Gemini Interactions API.
 
+![A blue whale maid generated with DSH Image Tools](./docs/images/demo.jpg)
+
+Generated through `image-generate` as a 16:9 output.
+
 [简体中文](./README.zh-CN.md)
 
 ## Third-party Service Recommendation (Affiliate Link)
@@ -81,12 +85,6 @@ The package's `dsh.bundle` declaration mounts both the Host and Web client. No m
 is required.
 
 ## Usage
-
-### Demo
-
-![A blue whale maid generated with DSH Image Tools](./docs/images/demo.jpg)
-
-The image above was generated through `image-generate` and demonstrates a 16:9 output.
 
 ### 1. Configure an image service
 
